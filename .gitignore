@@ -1,1 +1,4 @@
 # gitignore file
+.bash_history
+.python_history
+search_history

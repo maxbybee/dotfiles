@@ -1,0 +1,32 @@
+set autoindent
+unset casesensitive
+#set mouse
+set nonewlines
+set quickblank
+set speller "/usr/bin/aspell -x -c"
+set tabsize 4
+set wordbounds
+set cutfromcursor
+# Include
+# ~/.nano Directory should be shared on different systems/boxes
+include "~/.nano/markdown.nanorc"
+include "~/.nano/yaml.nanorc"
+include "~/.nano/sql.nanorc"
+include "~/.nano/python.nanorc"
+include "~/.nano/sh.nanorc"
+include "~/.nano/nginx.nanorc"
+include "~/.nano/php.nanorc"
+include "~/.nano/makefile.nanorc"
+include "~/.nano/java.nanorc"
+include "~/.nano/javascript.nanorc"
+include "~/.nano/js.nanorc"
+include "~/.nano/json.nanorc"
+include "~/.nano/html.nanorc"
+include "~/.nano/go.nanorc"
+include "~/.nano/git.nanorc"
+include "~/.nano/Dockerfile.nanorc"
+include "~/.nano/css.nanorc"
+include "~/.nano/c.nanorc"
+include "~/.nano/cmake.nanorc"
+include "~/.nano/conf.nanorc"
+include "~/.nano/asm.nanorc"
