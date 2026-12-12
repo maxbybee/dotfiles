@@ -1,0 +1,3 @@
+# deb https://ppa.launchpadcontent.net/mozillateam/ppa/ubuntu/ noble main # disabled on upgrade to noble
+# deb-src https://ppa.launchpadcontent.net/mozillateam/ppa/ubuntu/ jammy main
+deb https://ppa.launchpadcontent.net/mozillateam/ppa/ubuntu/ noble main

@@ -1,0 +1,14 @@
+# Prioritize Firefox (and its language packs) from the official Mozilla repository
+Package: *
+Pin: origin packages.mozilla.org
+Pin-Priority: 1000
+
+# Prioritize Thunderbird from the Mozilla Team PPA
+Package: thunderbird*
+Pin: release o=LP-PPA-mozillateam
+Pin-Priority: 1000
+
+# Block Ubuntu's snap-wrapper packages for both applications
+Package: firefox* thunderbird*
+Pin: release o=Ubuntu
+Pin-Priority: -1
